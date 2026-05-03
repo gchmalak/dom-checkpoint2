@@ -1,0 +1,14 @@
+<!-- HTML Setup:
+Create a new HTML file.
+Set up the basic structure of an HTML document with the <!DOCTYPE html> declaration, <html>, <head>, and <body> tags.
+Add a title to the document, such as "Color Changer".
+Create the Interface:
+Inside the body tag, create a <div> element with a class name of "container".
+Inside the container, add an <h1> element with the text "Color Changer".
+Create another <div> element with an id of "color-box". This will represent the box whose color will change.
+Add a <button> element with an id of "change-color-btn". The button should have the text "Change Color". -->
+<!-- Styling with CSS: Create a CSS file and link it to your HTML document using the
+<link /> tag. Style the container class to center its content horizontally and
+give it some top margin for spacing. Style the color-box id with a fixed width
+and height, and set a default background color. Style the change-color-btn id to
+make it visually appealing and easily clickable. -->
